@@ -1,0 +1,3 @@
+Sakarin villasukat,Teemu,20.5
+Kahvikuppi,Harri,3.0
+Mephisto Girlfriend,Mephisto,3000.0

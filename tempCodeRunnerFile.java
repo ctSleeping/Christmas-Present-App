@@ -1,0 +1,2 @@
+
+                lista.add(uusi);
